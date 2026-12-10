@@ -4,15 +4,6 @@ Stare curenta
 
 | Componenta | Stare |
 | --- | --- |
-| `src/snomed_ro/preprocess.py` (normalizare, clauze, antete de sectiune) | implementat, minimal |
-| `src/snomed_ro/lexicon.py` (potrivire exacta + prefix + fuzzy) | implementat, minimal |
-| `src/snomed_ro/assertion.py` (cue-uri + sectiuni) | implementat, minimal |
-| `src/snomed_ro/confidence.py` (Wilson, alegerea pragului) | implementat; increderea per potrivire e un **placeholder necalibrat** |
-| `src/snomed_ro/evaluate.py` (triple P/R/F1, raport auto) | implementat |
-| `src/snomed_ro/pipeline.py` + `scripts/predict` | implementat; ruleaza cap-coada |
-| `src/snomed_ro/retrieve.py`, `rerank.py` (Nivelul 1) | **stub** (`NotImplementedError`) |
-| `data/lexicon_ro.csv` | **seed mic** (cca 55 de randuri) doar ca sa ruleze pipeline-ul; de inlocuit cu lexiconul tau |
-| `data/concept_relations.csv` | 20 de perechi parinte -> copil (verificate pe dev) |
 | `notebooks/01_eda.ipynb` | rulat, cu outputuri |
 | `notebooks/02..06_*.ipynb` | scheleturi (neexecutate) |
 | `report/report.md` | schelet |
@@ -57,4 +48,3 @@ report/report.md          raportul (max 4 pagini)
 - Lexicon si relatii: facute manual; fiecare rand din lexicon are sursa in coloana `sursa`.
 - Modele pre-antrenate: *(niciunul momentan)*.
 - Instrumente AI folosite: *(de completat: ce asistent, pentru ce)*.
-# snomed-ro
