@@ -1,0 +1,52 @@
+concept_id,term,type,sursa
+38341003,hipertensiune arteriala,stem,seed: cunostinte medicale generale (de inlocuit)
+38341003,HTA,abbr,seed
+49436004,fibrilatie atriala,stem,seed
+49436004,FiA,abbr,seed
+13645005,bronhopneumopatie obstructiva cronica,stem,seed
+13645005,BPOC,abbr,seed
+84114007,insuficienta cardiaca,stem,seed
+84114007,ICC,abbr,seed
+57054005,infarct miocardic acut,stem,seed
+57054005,IMA,abbr,seed
+22298006,infarct miocardic,stem,seed
+1755008,infarct miocardic vechi,stem,seed
+194828000,angina pectorala,stem,seed
+53741008,ateroscleroza coronariana,stem,seed
+53741008,boala coronariana aterosclerotica,stem,seed
+230690007,accident vascular cerebral,stem,seed
+230690007,AVC,abbr,seed
+432504007,infarct cerebral,stem,seed
+274100004,hemoragie cerebrala,stem,seed
+73211009,diabet zaharat,stem,seed
+44054006,diabet zaharat tip 2,stem,seed
+46635009,diabet zaharat tip 1,stem,seed
+195967001,astm bronsic,stem,seed
+233604007,pneumonie,stem,seed
+59282003,tromboembolism pulmonar,stem,seed
+59282003,embolie pulmonara,stem,seed
+128053003,tromboza venoasa profunda,stem,seed
+128053003,TVP,abbr,seed
+709044004,boala cronica de rinichi,stem,seed
+709044004,BCR,abbr,seed
+14669001,insuficienta renala acuta,stem,seed
+91302008,sepsis,stem,seed
+76571007,soc septic,stem,seed
+40930008,hipotiroidism,stem,seed
+34486009,hipertiroidism,stem,seed
+414916001,obezitate,stem,seed
+64859006,osteoporoza,stem,seed
+396275006,artroza,stem,seed
+90560007,guta,stem,seed
+84757009,epilepsie,stem,seed
+49049000,boala parkinson,stem,seed
+26929004,boala alzheimer,stem,seed
+52448006,sindrom demential,stem,seed
+69896004,poliartrita reumatoida,stem,seed
+23986001,glaucom,stem,seed
+193570009,cataracta,stem,seed
+7200002,alcoolism,stem,seed
+7200002,etilism cronic,stem,seed
+58214004,schizofrenie,stem,seed
+35489007,depresie,stem,seed
+197480006,anxietate,stem,seed

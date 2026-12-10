@@ -1,0 +1,21 @@
+parent_id,child_id,note
+22298006,57054005,Myocardial infarction -> Acute myocardial infarction
+22298006,1755008,Myocardial infarction -> Old myocardial infarction
+84114007,703272007,Heart failure -> HFrEF
+84114007,446221000,Heart failure -> HFpEF
+84114007,56675007,Heart failure -> Acute heart failure
+73211009,44054006,Diabetes mellitus -> Type 2
+73211009,46635009,Diabetes mellitus -> Type 1
+709044004,433144002,CKD -> stage 3
+709044004,431857002,CKD -> stage 4
+709044004,433146000,CKD -> stage 5
+233604007,385093006,Pneumonia -> Community acquired pneumonia
+230690007,432504007,Cerebrovascular accident -> Cerebral infarction
+230690007,274100004,Cerebrovascular accident -> Cerebral hemorrhage
+13200003,397825006,Peptic ulcer -> Gastric ulcer
+13200003,51868009,Peptic ulcer -> Ulcer of duodenum
+370992007,13644009,Dyslipidemia -> Hypercholesterolemia
+370992007,55822004,Dyslipidemia -> Hyperlipidemia
+409622000,65710008,Respiratory failure -> Acute respiratory failure
+91302008,76571007,Sepsis -> Septic shock
+38341003,64715009,Hypertensive disorder -> Hypertensive heart disease
