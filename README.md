@@ -40,7 +40,7 @@ Formatul de iesire: `id,concept_id,assertion,confidence,route`.
 
 Versiunea curenta (doar lexicon + fuzzy) ruleaza pe CPU, fara GPU. **De masurat si completat aici** dupa ce adaug Nivelul 1: procesor/RAM, durata pentru 350 de fragmente, daca merge fara GPU.
 
-## Structura
+## Structura - TODO
 
 ```
 data/raw/                 concepts.csv, dev_fragments.csv, dev_labels.csv (copiate)
@@ -48,8 +48,6 @@ data/lexicon_ro.csv       sinonime + abrevieri, cu coloana "sursa"
 data/concept_relations.csv  parinte -> copil (specificitate)
 models/                   ponderi (Nivelul 1), goale deocamdata
 notebooks/                01..06 (vezi tabelul de mai sus)
-src/snomed_ro/            codul (pipeline.py = orchestratorul, adaugat fata de schema din plan)
-scripts/                  predict, reproduce.sh, fetch_models.sh
 report/report.md          raportul (max 4 pagini)
 ```
 
